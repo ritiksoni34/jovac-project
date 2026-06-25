@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Contact Form</title>
+    <link rel="stylesheet" href="contact.css">
+</head>
+
+<body>
+
+<div class="container">
+    <h2>User Registration Form</h2>
+
+    <form>
+
+        <!-- Full Name -->
+        <label>Full Name:</label>
+        <input type="text" required>
+
+        <!-- Email -->
+        <label>Email:</label>
+        <input type="email" required>
+
+        <!-- Phone -->
+        <label>Phone Number:</label>
+        <input type="tel" required>
+
+        <!-- Date -->
+        <label>Date of Birth:</label>
+        <input type="date" required>
+
+        <!-- Dropdown -->
+        <label>Select Plan:</label>
+        <select required>
+            <option value="">Choose</option>
+            <option>Basic</option>
+            <option>Premium</option>
+            <option>Enterprise</option>
+        </select>
+
+        <!-- Radio Buttons -->
+        <label>Gender:</label>
+        <input class="radio" type="radio" name="gender" required> Male
+        <input class="radio" type="radio" name="gender"> Female
+
+        <br><br>
+
+        <!-- Checkboxes -->
+        <label>Interests:</label>
+        <input class="check" type="checkbox"> Technology
+        <input class="check" type="checkbox"> Business
+        <input class="check" type="checkbox"> Marketing
+
+        <!-- Text Area -->
+        <label>Message:</label>
+        <textarea rows="4" required></textarea>
+
+        <!-- Buttons -->
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+
+    </form>
+</div>
+
+</body>
+</html>

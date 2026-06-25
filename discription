@@ -1,0 +1,48 @@
+A startup wants to launch a new digital product website to showcase its services and attract users. Your team has been selected to design and develop the initial frontend prototype of this product using modern web development practices.
+
+Your goal is to convert a product idea into a responsive, visually appealing, and well-structured website using HTML, CSS, and Git/GitHub.
+
+The complete project must be developed with proper version control and follow clean coding practices.
+
+ 
+Pages to Build
+1. index.html — Product Landing Page
+Create an attractive homepage containing:
+
+Navigation bar with product name & menu links
+Hero section with:
+Product headline
+Description
+Call-to-action button
+Features section with minimum 4 feature cards
+Product benefits section
+Footer with contact/social information
+2. product.html — Product Showcase Page
+Create a product details page including:
+
+Product overview
+Key features
+Pricing/plans section
+Customer/user testimonials
+FAQ section
+3. contact.html — User Registration / Contact Form
+Create a functional UI form containing:
+
+Full Name
+Email
+Phone Number
+Date Field
+Dropdown Selection
+Radio Buttons
+Checkboxes
+Text Area
+Submit & Reset Buttons
+Apply proper HTML5 validation.
+
+4. about.html — About Product & Team
+Create an about page containing:
+
+Product vision
+Team member cards
+Team roles
+Company/product story

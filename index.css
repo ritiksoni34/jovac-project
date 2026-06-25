@@ -1,0 +1,88 @@
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: #333;
+            padding: 15px;;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: white;
+        }
+
+        .links{
+            display: flex;
+            height: 45px;
+            width: 400px;
+            align-items: center;
+            justify-content: space-around;
+        }
+
+        .links a{
+            text-decoration: none;
+            color: #ffffff;
+        }
+        /* Hero Section */
+        .hero {
+            text-align: center;
+            padding: 60px;
+            background-color: #f2f2f2;
+        }
+
+        .hero h1 {
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            margin-bottom: 20px;
+        }
+
+        .hero button {
+            padding: 10px 20px;
+            border: none;
+            background-color: blue;
+            border-radius: 10px;
+            color: white;
+            cursor: pointer;
+        }
+
+        /* Features */
+        .features {
+            padding: 40px;
+            text-align: center;
+        }
+
+        .card {
+            display: inline-block;
+            width: 200px;
+            border: 1px solid gray;
+            margin: 10px;
+            padding: 15px;
+        }
+
+        /* Benefits */
+        .benefits {
+            padding: 40px;
+            background-color: #fafafa;
+        }
+
+        .benefits ul {
+            margin-left: 30px;
+            margin-top: 15px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
